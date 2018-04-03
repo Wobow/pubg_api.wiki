@@ -28,6 +28,8 @@ To build: `npm run build`
 
 **You have to annotate every function you write**
 
+# Writing code
+
 ## Simple API call
 
 In the `index.js` file, write your function with the following prototype:
